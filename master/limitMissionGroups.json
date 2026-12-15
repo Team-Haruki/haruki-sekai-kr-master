@@ -221,5 +221,16 @@
     "keyMissionId": 160,
     "name": "[4.5주년 기념] 기간 한정 미션",
     "startAt": 1795100400000
+  },
+  {
+    "assetbundleName": "limitmission_twins",
+    "barIcon": "LimitMissionTwins",
+    "distributionEndAt": 1799495999000,
+    "endAt": 1798891199000,
+    "iconAssetbundleName": "limitmission_kagami",
+    "id": 27,
+    "keyMissionId": 167,
+    "name": "카가미네 린과 카가미네 렌의 기념일 한정 미션",
+    "startAt": 1798178400000
   }
 ]

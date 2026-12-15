@@ -542,6 +542,12 @@
     "pronunciation": "ほっこりおんせん"
   },
   {
+    "id": 93,
+    "mysekaiFixtureTagType": "series",
+    "name": "크리스마스",
+    "pronunciation": "くりすます"
+  },
+  {
     "id": 95,
     "mysekaiFixtureTagType": "series",
     "name": "코스믹 셔틀",
@@ -6518,6 +6524,36 @@
     "pronunciation": "ひのもりしずくばーすでーにじゅうご"
   },
   {
+    "id": 11002,
+    "mysekaiFixtureTagType": "none",
+    "name": "크리스마스트리",
+    "pronunciation": "くりすますのつりー"
+  },
+  {
+    "id": 11003,
+    "mysekaiFixtureTagType": "none",
+    "name": "크리스마스 썰매",
+    "pronunciation": "くりすますのそり"
+  },
+  {
+    "id": 11004,
+    "mysekaiFixtureTagType": "none",
+    "name": "크리스마스 선물",
+    "pronunciation": "くりすますのぷれぜんと"
+  },
+  {
+    "id": 11005,
+    "mysekaiFixtureTagType": "none",
+    "name": "크리스마스 화환",
+    "pronunciation": "くりすますのりーす"
+  },
+  {
+    "id": 11006,
+    "mysekaiFixtureTagType": "none",
+    "name": "크리스마스 조명",
+    "pronunciation": "くりすますのらいと"
+  },
+  {
     "id": 11007,
     "mysekaiFixtureTagType": "none",
     "name": "기념일 케이크 (린)",
@@ -7526,6 +7562,474 @@
     "pronunciation": "りみてっどすたいるぼりゅーむすりーかいとのぬいぐるみえる"
   },
   {
+    "id": 11183,
+    "mysekaiFixtureTagType": "none",
+    "name": "이치카의 다이아몬드 오브제/S",
+    "pronunciation": "いちかのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11184,
+    "mysekaiFixtureTagType": "none",
+    "name": "이치카의 다이아몬드 오브제/M",
+    "pronunciation": "いちかのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11185,
+    "mysekaiFixtureTagType": "none",
+    "name": "이치카의 다이아몬드 오브제/L",
+    "pronunciation": "いちかのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11186,
+    "mysekaiFixtureTagType": "none",
+    "name": "사키의 다이아몬드 오브제/S",
+    "pronunciation": "さきのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11187,
+    "mysekaiFixtureTagType": "none",
+    "name": "사키의 다이아몬드 오브제/M",
+    "pronunciation": "さきのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11188,
+    "mysekaiFixtureTagType": "none",
+    "name": "사키의 다이아몬드 오브제/L",
+    "pronunciation": "さきのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11189,
+    "mysekaiFixtureTagType": "none",
+    "name": "호나미의 다이아몬드 오브제/S",
+    "pronunciation": "ほなみのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11190,
+    "mysekaiFixtureTagType": "none",
+    "name": "호나미의 다이아몬드 오브제/M",
+    "pronunciation": "ほなみのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11191,
+    "mysekaiFixtureTagType": "none",
+    "name": "호나미의 다이아몬드 오브제/L",
+    "pronunciation": "ほなみのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11192,
+    "mysekaiFixtureTagType": "none",
+    "name": "시호의 다이아몬드 오브제/S",
+    "pronunciation": "しほのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11193,
+    "mysekaiFixtureTagType": "none",
+    "name": "시호의 다이아몬드 오브제/M",
+    "pronunciation": "しほのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11194,
+    "mysekaiFixtureTagType": "none",
+    "name": "시호의 다이아몬드 오브제/L",
+    "pronunciation": "しほのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11195,
+    "mysekaiFixtureTagType": "none",
+    "name": "미노리의 다이아몬드 오브제/S",
+    "pronunciation": "みのりのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11196,
+    "mysekaiFixtureTagType": "none",
+    "name": "미노리의 다이아몬드 오브제/M",
+    "pronunciation": "みのりのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11197,
+    "mysekaiFixtureTagType": "none",
+    "name": "미노리의 다이아몬드 오브제/L",
+    "pronunciation": "みのりのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11198,
+    "mysekaiFixtureTagType": "none",
+    "name": "하루카의 다이아몬드 오브제/S",
+    "pronunciation": "はるかのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11199,
+    "mysekaiFixtureTagType": "none",
+    "name": "하루카의 다이아몬드 오브제/M",
+    "pronunciation": "はるかのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11200,
+    "mysekaiFixtureTagType": "none",
+    "name": "하루카의 다이아몬드 오브제/L",
+    "pronunciation": "はるかのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11201,
+    "mysekaiFixtureTagType": "none",
+    "name": "아이리의 다이아몬드 오브제/S",
+    "pronunciation": "あいりのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11202,
+    "mysekaiFixtureTagType": "none",
+    "name": "아이리의 다이아몬드 오브제/M",
+    "pronunciation": "あいりのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11203,
+    "mysekaiFixtureTagType": "none",
+    "name": "아이리의 다이아몬드 오브제/L",
+    "pronunciation": "あいりのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11204,
+    "mysekaiFixtureTagType": "none",
+    "name": "시즈쿠의 다이아몬드 오브제/S",
+    "pronunciation": "しずくのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11205,
+    "mysekaiFixtureTagType": "none",
+    "name": "시즈쿠의 다이아몬드 오브제/M",
+    "pronunciation": "しずくのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11206,
+    "mysekaiFixtureTagType": "none",
+    "name": "시즈쿠의 다이아몬드 오브제/L",
+    "pronunciation": "しずくのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11207,
+    "mysekaiFixtureTagType": "none",
+    "name": "코하네의 다이아몬드 오브제/S",
+    "pronunciation": "こはねのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11208,
+    "mysekaiFixtureTagType": "none",
+    "name": "코하네의 다이아몬드 오브제/M",
+    "pronunciation": "こはねのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11209,
+    "mysekaiFixtureTagType": "none",
+    "name": "코하네의 다이아몬드 오브제/L",
+    "pronunciation": "こはねのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11210,
+    "mysekaiFixtureTagType": "none",
+    "name": "안의 다이아몬드 오브제/S",
+    "pronunciation": "あんのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11211,
+    "mysekaiFixtureTagType": "none",
+    "name": "안의 다이아몬드 오브제/M",
+    "pronunciation": "あんのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11212,
+    "mysekaiFixtureTagType": "none",
+    "name": "안의 다이아몬드 오브제/L",
+    "pronunciation": "あんのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11213,
+    "mysekaiFixtureTagType": "none",
+    "name": "아키토의 다이아몬드 오브제/S",
+    "pronunciation": "あきとのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11214,
+    "mysekaiFixtureTagType": "none",
+    "name": "아키토의 다이아몬드 오브제/M",
+    "pronunciation": "あきとのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11215,
+    "mysekaiFixtureTagType": "none",
+    "name": "아키토의 다이아몬드 오브제/L",
+    "pronunciation": "あきとのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11216,
+    "mysekaiFixtureTagType": "none",
+    "name": "토우야의 다이아몬드 오브제/S",
+    "pronunciation": "とうやのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11217,
+    "mysekaiFixtureTagType": "none",
+    "name": "토우야의 다이아몬드 오브제/M",
+    "pronunciation": "とうやのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11218,
+    "mysekaiFixtureTagType": "none",
+    "name": "토우야의 다이아몬드 오브제/L",
+    "pronunciation": "とうやのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11219,
+    "mysekaiFixtureTagType": "none",
+    "name": "츠카사의 다이아몬드 오브제/S",
+    "pronunciation": "つかさのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11220,
+    "mysekaiFixtureTagType": "none",
+    "name": "츠카사의 다이아몬드 오브제/M",
+    "pronunciation": "つかさのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11221,
+    "mysekaiFixtureTagType": "none",
+    "name": "츠카사의 다이아몬드 오브제/L",
+    "pronunciation": "つかさのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11222,
+    "mysekaiFixtureTagType": "none",
+    "name": "에무의 다이아몬드 오브제/S",
+    "pronunciation": "えむのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11223,
+    "mysekaiFixtureTagType": "none",
+    "name": "에무의 다이아몬드 오브제/M",
+    "pronunciation": "えむのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11224,
+    "mysekaiFixtureTagType": "none",
+    "name": "에무의 다이아몬드 오브제/L",
+    "pronunciation": "えむのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11225,
+    "mysekaiFixtureTagType": "none",
+    "name": "네네의 다이아몬드 오브제/S",
+    "pronunciation": "ねねのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11226,
+    "mysekaiFixtureTagType": "none",
+    "name": "네네의 다이아몬드 오브제/M",
+    "pronunciation": "ねねのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11227,
+    "mysekaiFixtureTagType": "none",
+    "name": "네네의 다이아몬드 오브제/L",
+    "pronunciation": "ねねのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11228,
+    "mysekaiFixtureTagType": "none",
+    "name": "루이의 다이아몬드 오브제/S",
+    "pronunciation": "るいのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11229,
+    "mysekaiFixtureTagType": "none",
+    "name": "루이의 다이아몬드 오브제/M",
+    "pronunciation": "るいのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11230,
+    "mysekaiFixtureTagType": "none",
+    "name": "루이의 다이아몬드 오브제/L",
+    "pronunciation": "るいのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11231,
+    "mysekaiFixtureTagType": "none",
+    "name": "카나데의 다이아몬드 오브제/S",
+    "pronunciation": "かなでのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11232,
+    "mysekaiFixtureTagType": "none",
+    "name": "카나데의 다이아몬드 오브제/M",
+    "pronunciation": "かなでのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11233,
+    "mysekaiFixtureTagType": "none",
+    "name": "카나데의 다이아몬드 오브제/L",
+    "pronunciation": "かなでのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11234,
+    "mysekaiFixtureTagType": "none",
+    "name": "마후유의 다이아몬드 오브제/S",
+    "pronunciation": "まふゆのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11235,
+    "mysekaiFixtureTagType": "none",
+    "name": "마후유의 다이아몬드 오브제/M",
+    "pronunciation": "まふゆのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11236,
+    "mysekaiFixtureTagType": "none",
+    "name": "마후유의 다이아몬드 오브제/L",
+    "pronunciation": "まふゆのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11237,
+    "mysekaiFixtureTagType": "none",
+    "name": "에나의 다이아몬드 오브제/S",
+    "pronunciation": "えなのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11238,
+    "mysekaiFixtureTagType": "none",
+    "name": "에나의 다이아몬드 오브제/M",
+    "pronunciation": "えなのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11239,
+    "mysekaiFixtureTagType": "none",
+    "name": "에나의 다이아몬드 오브제/L",
+    "pronunciation": "えなのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11240,
+    "mysekaiFixtureTagType": "none",
+    "name": "미즈키의 다이아몬드 오브제/S",
+    "pronunciation": "みずきのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11241,
+    "mysekaiFixtureTagType": "none",
+    "name": "미즈키의 다이아몬드 오브제/M",
+    "pronunciation": "みずきのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11242,
+    "mysekaiFixtureTagType": "none",
+    "name": "미즈키의 다이아몬드 오브제/L",
+    "pronunciation": "みずきのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11243,
+    "mysekaiFixtureTagType": "none",
+    "name": "미쿠의 다이아몬드 오브제/S",
+    "pronunciation": "みくのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11244,
+    "mysekaiFixtureTagType": "none",
+    "name": "미쿠의 다이아몬드 오브제/M",
+    "pronunciation": "みくのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11245,
+    "mysekaiFixtureTagType": "none",
+    "name": "미쿠의 다이아몬드 오브제/L",
+    "pronunciation": "みくのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11246,
+    "mysekaiFixtureTagType": "none",
+    "name": "린의 다이아몬드 오브제/S",
+    "pronunciation": "りんのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11247,
+    "mysekaiFixtureTagType": "none",
+    "name": "린의 다이아몬드 오브제/M",
+    "pronunciation": "りんのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11248,
+    "mysekaiFixtureTagType": "none",
+    "name": "린의 다이아몬드 오브제/L",
+    "pronunciation": "りんのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11249,
+    "mysekaiFixtureTagType": "none",
+    "name": "렌의 다이아몬드 오브제/S",
+    "pronunciation": "れんのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11250,
+    "mysekaiFixtureTagType": "none",
+    "name": "렌의 다이아몬드 오브제/M",
+    "pronunciation": "れんのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11251,
+    "mysekaiFixtureTagType": "none",
+    "name": "렌의 다이아몬드 오브제/L",
+    "pronunciation": "れんのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11252,
+    "mysekaiFixtureTagType": "none",
+    "name": "루카의 다이아몬드 오브제/S",
+    "pronunciation": "るかのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11253,
+    "mysekaiFixtureTagType": "none",
+    "name": "루카의 다이아몬드 오브제/M",
+    "pronunciation": "るかのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11254,
+    "mysekaiFixtureTagType": "none",
+    "name": "루카의 다이아몬드 오브제/L",
+    "pronunciation": "るかのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11255,
+    "mysekaiFixtureTagType": "none",
+    "name": "MEIKO의 다이아몬드 오브제/S",
+    "pronunciation": "めいこのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11256,
+    "mysekaiFixtureTagType": "none",
+    "name": "MEIKO의 다이아몬드 오브제/M",
+    "pronunciation": "めいこのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11257,
+    "mysekaiFixtureTagType": "none",
+    "name": "MEIKO의 다이아몬드 오브제/L",
+    "pronunciation": "めいこのだいやもんどおぶじぇえる"
+  },
+  {
+    "id": 11258,
+    "mysekaiFixtureTagType": "none",
+    "name": "KAITO의 다이아몬드 오브제/S",
+    "pronunciation": "かいとのだいやもんどおぶじぇえす"
+  },
+  {
+    "id": 11259,
+    "mysekaiFixtureTagType": "none",
+    "name": "KAITO의 다이아몬드 오브제/M",
+    "pronunciation": "かいとのだいやもんどおぶじぇえむ"
+  },
+  {
+    "id": 11260,
+    "mysekaiFixtureTagType": "none",
+    "name": "KAITO의 다이아몬드 오브제/L",
+    "pronunciation": "かいとのだいやもんどおぶじぇえる"
+  },
+  {
     "id": 11261,
     "mysekaiFixtureTagType": "none",
     "name": "생일 케이크 (미노리)",
@@ -7665,6 +8169,54 @@
   },
   {
     "id": 90017,
+    "mysekaiFixtureTagType": "none",
+    "name": "플레이어 창작 작품",
+    "pronunciation": "플레이어 창작 작품"
+  },
+  {
+    "id": 90018,
+    "mysekaiFixtureTagType": "none",
+    "name": "크리스마스 선물 인형",
+    "pronunciation": "크리스마스 선물 인형"
+  },
+  {
+    "id": 90019,
+    "mysekaiFixtureTagType": "none",
+    "name": "비밀의 난로",
+    "pronunciation": "비밀의 난로"
+  },
+  {
+    "id": 90020,
+    "mysekaiFixtureTagType": "none",
+    "name": "비밀 소원",
+    "pronunciation": "비밀 소원"
+  },
+  {
+    "id": 90021,
+    "mysekaiFixtureTagType": "none",
+    "name": "크리스마스 열차",
+    "pronunciation": "크리스마스 열차"
+  },
+  {
+    "id": 90022,
+    "mysekaiFixtureTagType": "none",
+    "name": "세카이의 눈사람",
+    "pronunciation": "세카이의 눈사람"
+  },
+  {
+    "id": 90023,
+    "mysekaiFixtureTagType": "none",
+    "name": "산타의 우체통",
+    "pronunciation": "산타의 우체통"
+  },
+  {
+    "id": 90024,
+    "mysekaiFixtureTagType": "none",
+    "name": "선물을 위한 방향표",
+    "pronunciation": "선물을 위한 방향표"
+  },
+  {
+    "id": 90025,
     "mysekaiFixtureTagType": "none",
     "name": "플레이어 창작 작품",
     "pronunciation": "플레이어 창작 작품"

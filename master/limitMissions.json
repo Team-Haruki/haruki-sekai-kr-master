@@ -1407,5 +1407,69 @@
     "resourceBoxId": 100052,
     "sentence": "위 미션들 모두 통과하기",
     "seq": 1
+  },
+  {
+    "id": 161,
+    "limitMissionGroupId": 27,
+    "limitMissionType": "clear_live_kagamine_leader",
+    "requirement": 15,
+    "resourceBoxId": 100016,
+    "sentence": "카가미네 린과 카가미네 렌으로 편성하여 라이브 15회 플레이하기",
+    "seq": 1
+  },
+  {
+    "id": 162,
+    "limitMissionGroupId": 27,
+    "limitMissionType": "master_piece_exchange",
+    "requirement": 1,
+    "resourceBoxId": 100045,
+    "sentence": "마음의 조각 교환소에서 1회 교환하기 (마음의 조각은 대기실에서 멤버 교환을 통해 획득 가능)",
+    "seq": 1
+  },
+  {
+    "id": 163,
+    "limitMissionGroupId": 27,
+    "limitMissionType": "buy_event_item",
+    "requirement": 3,
+    "resourceBoxId": 100044,
+    "sentence": "이벤트 교환소에서 3회 교환하기",
+    "seq": 1
+  },
+  {
+    "id": 164,
+    "limitMissionGroupId": 27,
+    "limitMissionType": "character_rank_kagamine",
+    "requirement": 5,
+    "resourceBoxId": 100053,
+    "sentence": "카가미네 린과 카가미네 렌의 캐릭터 랭크 5 달성하기",
+    "seq": 1
+  },
+  {
+    "id": 165,
+    "limitMissionGroupId": 27,
+    "limitMissionType": "master_rank",
+    "requirement": 1,
+    "resourceBoxId": 100046,
+    "sentence": "멤버의 마스터 랭크 누적 1회 랭크 업 하기",
+    "seq": 1
+  },
+  {
+    "id": 166,
+    "limitMissionGroupId": 27,
+    "limitMissionType": "clear_virtual_live",
+    "requirement": 1,
+    "resourceBoxId": 100025,
+    "sentence": "'버추얼 라이브' 1회 참가하기",
+    "seq": 1
+  },
+  {
+    "id": 167,
+    "limitMissionGroupId": 27,
+    "limitMissionType": "clear_all_limit_mission",
+    "requirement": 6,
+    "resourceBoxId": 100026,
+    "selectableRewardGroupId": 1007,
+    "sentence": "카가미네 린 또는 카가미네 렌의 기념일 축제 한정 미션 모두 클리어하기",
+    "seq": 1
   }
 ]

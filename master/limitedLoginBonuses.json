@@ -2742,6 +2742,62 @@
     "startAt": 1795143600000
   },
   {
+    "assetbundleName": "christmas_2025",
+    "endAt": 1798210799000,
+    "id": 200,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 349,
+        "resourceBoxId": 212,
+        "limitedLoginBonusId": 200
+      }
+    ],
+    "startAt": 1798038000000
+  },
+  {
+    "assetbundleName": "countdown_2026",
+    "endAt": 1798469999000,
+    "id": 201,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 350,
+        "resourceBoxId": 213,
+        "limitedLoginBonusId": 201
+      }
+    ],
+    "startAt": 1798383600000
+  },
+  {
+    "assetbundleName": "countdown_2026",
+    "endAt": 1798556399000,
+    "id": 202,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 351,
+        "resourceBoxId": 214,
+        "limitedLoginBonusId": 202
+      }
+    ],
+    "startAt": 1798470000000
+  },
+  {
+    "assetbundleName": "countdown_2026",
+    "endAt": 1798642799000,
+    "id": 203,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 352,
+        "resourceBoxId": 215,
+        "limitedLoginBonusId": 203
+      }
+    ],
+    "startAt": 1798556400000
+  },
+  {
     "assetbundleName": "sanrio_collab_2026",
     "endAt": 1771599599000,
     "id": 205,

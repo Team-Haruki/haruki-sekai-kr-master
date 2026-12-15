@@ -333,5 +333,45 @@
     "groupId": 1006,
     "id": 1050,
     "resourceBoxId": 1050
+  },
+  {
+    "groupId": 1007,
+    "id": 1051,
+    "resourceBoxId": 1051
+  },
+  {
+    "groupId": 1007,
+    "id": 1052,
+    "resourceBoxId": 1052
+  },
+  {
+    "groupId": 1007,
+    "id": 1053,
+    "resourceBoxId": 1053
+  },
+  {
+    "groupId": 1007,
+    "id": 1054,
+    "resourceBoxId": 1054
+  },
+  {
+    "groupId": 1007,
+    "id": 1055,
+    "resourceBoxId": 1055
+  },
+  {
+    "groupId": 1007,
+    "id": 1056,
+    "resourceBoxId": 1056
+  },
+  {
+    "groupId": 1007,
+    "id": 1057,
+    "resourceBoxId": 1057
+  },
+  {
+    "groupId": 1007,
+    "id": 1058,
+    "resourceBoxId": 1058
   }
 ]
