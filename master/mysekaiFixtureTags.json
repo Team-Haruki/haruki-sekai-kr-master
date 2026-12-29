@@ -548,6 +548,12 @@
     "pronunciation": "くりすます"
   },
   {
+    "id": 94,
+    "mysekaiFixtureTagType": "series",
+    "name": "새해",
+    "pronunciation": "しょうがつ"
+  },
+  {
     "id": 95,
     "mysekaiFixtureTagType": "series",
     "name": "코스믹 셔틀",
@@ -6624,6 +6630,18 @@
     "mysekaiFixtureTagType": "none",
     "name": "카가미네 렌 기념일 '26",
     "pronunciation": "かがみねれんあにばーさりーにじゅうご"
+  },
+  {
+    "id": 11019,
+    "mysekaiFixtureTagType": "none",
+    "name": "소나무 장식",
+    "pronunciation": "かどまつ"
+  },
+  {
+    "id": 11020,
+    "mysekaiFixtureTagType": "none",
+    "name": "카가미모치",
+    "pronunciation": "かがみもち"
   },
   {
     "id": 11021,

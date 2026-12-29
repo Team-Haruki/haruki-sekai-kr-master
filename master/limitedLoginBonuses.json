@@ -2798,6 +2798,80 @@
     "startAt": 1798556400000
   },
   {
+    "assetbundleName": "newyear_2026",
+    "endAt": 1800471599000,
+    "id": 204,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 353,
+        "resourceBoxId": 216,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 2,
+        "id": 354,
+        "resourceBoxId": 1183,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 3,
+        "id": 355,
+        "resourceBoxId": 218,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 4,
+        "id": 356,
+        "resourceBoxId": 217,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 5,
+        "id": 357,
+        "resourceBoxId": 218,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 6,
+        "id": 358,
+        "resourceBoxId": 217,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 7,
+        "id": 359,
+        "resourceBoxId": 218,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 8,
+        "id": 360,
+        "resourceBoxId": 219,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 9,
+        "id": 361,
+        "resourceBoxId": 220,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 10,
+        "id": 362,
+        "resourceBoxId": 219,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 11,
+        "id": 363,
+        "resourceBoxId": 220,
+        "limitedLoginBonusId": 204
+      }
+    ],
+    "startAt": 1798686000000
+  },
+  {
     "assetbundleName": "sanrio_collab_2026",
     "endAt": 1771599599000,
     "id": 205,

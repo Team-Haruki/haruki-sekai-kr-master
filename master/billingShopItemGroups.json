@@ -224,6 +224,20 @@
     "seq": 300590
   },
   {
+    "assetbundleName": "shop_300950",
+    "billingShopItemIds": [
+      300950,
+      300951,
+      300952,
+      300953,
+      300954
+    ],
+    "billingShopItemType": "costume_3d",
+    "id": 52,
+    "name": "'이그조틱' 의상",
+    "seq": 300950
+  },
+  {
     "assetbundleName": "shop_400010",
     "billingShopItemIds": [
       400010,
@@ -236,6 +250,20 @@
     "mysekaiLiveMissionRewardGameCharacterGroupId": 2,
     "name": "[컬러풀 페스티벌 스타일] 인형",
     "seq": 400010
+  },
+  {
+    "assetbundleName": "shop_400020",
+    "billingShopItemIds": [
+      400020,
+      400021,
+      400022,
+      400023
+    ],
+    "billingShopItemType": "mysekai_blueprint",
+    "id": 56,
+    "mysekaiLiveMissionRewardGameCharacterGroupId": 3,
+    "name": "[컬러풀 페스티벌 스타일] 인형 (제2탄) 설계도 (S/M/L)",
+    "seq": 400020
   },
   {
     "assetbundleName": "shop_40014",

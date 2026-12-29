@@ -1035,6 +1035,15 @@
     "skinColorCode": "#ffffff"
   },
   {
+    "accessoryAssetbundleName": "fullset_0118",
+    "assetbundleName": "fullset_0118",
+    "costumeAssetbundleName": "fullset_0118",
+    "id": 118,
+    "name": "양 인형탈",
+    "seq": 1390,
+    "skinColorCode": "#ffffff"
+  },
+  {
     "accessoryAssetbundleName": "fullset_1001",
     "assetbundleName": "fullset_1001",
     "costumeAssetbundleName": "fullset_1001",

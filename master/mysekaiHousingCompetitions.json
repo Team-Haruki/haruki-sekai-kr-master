@@ -262,5 +262,16 @@
     "reviewStartAt": 1792076400000,
     "submitEndAt": 1792940399000,
     "submitStartAt": 1792076400000
+  },
+  {
+    "aggregateAt": 1799679599000,
+    "backNumberAccentColorCode": "#1e98ee",
+    "backgroundImageAssetbundleFileName": "bg_competition_contest_1",
+    "description": "2027 겨울 '마이세카이' 백경 기념",
+    "id": 105,
+    "name": "'세카이'의 겨울 2027",
+    "reviewStartAt": 1798729200000,
+    "submitEndAt": 1799593199000,
+    "submitStartAt": 1798729200000
   }
 ]

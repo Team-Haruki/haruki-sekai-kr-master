@@ -4381,6 +4381,12 @@
     "pronunciation": "제6차 '세카이' 마음 랭킹 칭호"
   },
   {
+    "honorType": "event",
+    "id": 20033,
+    "name": "베스트 크리에이터 '세카이'의 겨울 2027",
+    "pronunciation": "베스트 크리에이터 '세카이'의 겨울 2027"
+  },
+  {
     "frameName": "honor_bg_supportv2_1",
     "honorType": "limitevent_v2",
     "id": 30026,

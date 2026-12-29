@@ -3368,6 +3368,62 @@
     "convertResourceBoxId": 2
   },
   {
+    "assetbundleName": "ceil_item_birthday",
+    "convertStartAt": 1804831200000,
+    "id": 508,
+    "name": "[요이사키 카나데] HAPPY BIRTHDAY 뽑기 스티커",
+    "gachaId": 904,
+    "convertResourceBoxId": 2
+  },
+  {
+    "assetbundleName": "ceil_item",
+    "convertStartAt": 1805425200000,
+    "id": 509,
+    "name": "찰나의 Sunny days 뽑기 스티커",
+    "gachaId": 906,
+    "convertResourceBoxId": 2
+  },
+  {
+    "assetbundleName": "ceil_item_limited",
+    "convertStartAt": 1805598000000,
+    "id": 510,
+    "name": "[재등장] Night sweet meal 뽑기 스티커",
+    "gachaId": 907,
+    "convertResourceBoxId": 2
+  },
+  {
+    "assetbundleName": "ceil_item_limited",
+    "convertStartAt": 1805598000000,
+    "id": 511,
+    "name": "[재등장] The Party Of Blast!! 뽑기 스티커",
+    "gachaId": 908,
+    "convertResourceBoxId": 2
+  },
+  {
+    "assetbundleName": "ceil_item_birthday",
+    "convertStartAt": 1805436000000,
+    "id": 512,
+    "name": "[KAITO] HAPPY ANNIVERSARY 뽑기 스티커",
+    "gachaId": 909,
+    "convertResourceBoxId": 2
+  },
+  {
+    "assetbundleName": "ceil_item",
+    "convertStartAt": 1806202800000,
+    "id": 513,
+    "name": "Rabbit Kingdom♡ 뽑기 스티커",
+    "gachaId": 911,
+    "convertResourceBoxId": 2
+  },
+  {
+    "assetbundleName": "ceil_item_birthday",
+    "convertStartAt": 1806732000000,
+    "id": 514,
+    "name": "[아즈사와 코하네] HAPPY BIRTHDAY 뽑기 스티커",
+    "gachaId": 913,
+    "convertResourceBoxId": 2
+  },
+  {
     "assetbundleName": "ceil_item_limited",
     "convertStartAt": 1790650800000,
     "id": 528,
